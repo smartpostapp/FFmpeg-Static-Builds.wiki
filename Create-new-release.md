@@ -1,4 +1,3 @@
-### Instructions
 1. Create empty folder called `bin` on system
 2. Download new build from [here](https://johnvansickle.com/ffmpeg/)
    - Select `ffmpeg-release-amd64-static.tar.xz` of the latest released build
